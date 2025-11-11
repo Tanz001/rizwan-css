@@ -1,0 +1,25 @@
+/* App level */
+#tsparticles {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+/* Navbar and Footer z-index */
+nav,
+footer {
+  position: relative;
+  z-index: 2;
+}
+#tsparticles {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;           /* behind all content */
+  pointer-events: none; /* allow clicks & scroll through particles */
+}

@@ -1,0 +1,41 @@
+/* ============================= */
+/*       CSS VARIABLES           */
+/* ============================= */
+
+/* Colors */
+:root {
+  --primary-color: #00e5ff;        /* Neon techy accent */
+  --secondary-color: #ff6ec7;      /* Optional highlight */
+  --text-color: #ffffff;           /* Main text */
+  --text-secondary: rgba(255, 255, 255, 0.7); /* Subtext */
+  --bg-gradient-start: #0f2027;    /* Dark gradient start */
+  --bg-gradient-end: #203a43;      /* Dark gradient end */
+  --glass-bg: rgba(255, 255, 255, 0.05);
+  --glass-border: rgba(255, 255, 255, 0.2);
+
+  /* Fonts */
+  --font-sans: 'Poppins', sans-serif;
+  --font-mono: 'Fira Code', monospace;
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 12px;
+  --radius-lg: 24px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 6px rgba(0,0,0,0.2);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.3);
+  --shadow-lg: 0 8px 20px rgba(0,0,0,0.5);
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 32px;
+  --space-xl: 64px;
+
+  /* Transitions */
+  --transition-fast: 0.2s ease-in-out;
+  --transition-medium: 0.4s ease-in-out;
+  --transition-slow: 0.6s ease-in-out;
+}
